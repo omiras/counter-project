@@ -2,10 +2,10 @@
 let counter = 0;
 
 // Recuperamos el objeto (nodo) del botón de decrementar
-const btnLowerCount = document.querySelector(".prevBtn");
+const btnLowerCount = document.querySelector("#decrement");
 
 // Recuperamos el objeto (nodo) del botón de incrementar
-const btnAddCount = document.querySelector(".nextBtn");
+const btnAddCount = document.querySelector("#increment");
 
 // Recuperamos el objeto (nodo) del contenedor donde va a ir la información textual a mostrar al usuario
 const displayCount = document.querySelector('#counter');
